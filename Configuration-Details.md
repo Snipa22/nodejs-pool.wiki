@@ -16,4 +16,7 @@ This will mostly be details that may not be obvious about particular configurati
 |payout|feesForTxn|This is the amount of money that must always be left in the pool wallet, owed to the Fee address, to provide buffer for PPS and other pool usage|||
 |pool|address|The coin address that will be sent to the RPC daemon for the block template.  This should be your wallet-rpc address||X|
 |payout|feeAddress|The address that fees will eventually be sent to||X|
-|general|mailgunKey||X||
+|general|mailgunKey|The key from a Mailgun account to send e-mails from|X||
+|general|mailgunURL|The URL from a Mailgun account to send e-mails from|X||
+|general|emailFrom|The From header in e-mails from your |X||
+|general|shareHost|The location of /leafApi from remoteShare daemon.  This is generally going to be http://127.0.0.1:8000/leafApi if using localhost, or whatever your passthrough is in your webserver||X|
