@@ -21,3 +21,4 @@ This will mostly be details that may not be obvious about particular configurati
 |general|emailFrom|The From header in e-mails from your pool will send from.  Example: XMRPool.net Admins <noreply@xmrpool.net>|X||
 |general|shareHost|The location of /leafApi from remoteShare daemon.  This is generally going to be http://127.0.0.1:8000/leafApi if using localhost, or whatever your passthrough is in your webserver||X|
 |general|adminEmail|The e-mail address that the pool will send notifications to about state issues and/or errors such as payment daemon.  Needs to have Mailgun setup|X||
+|general|emailSig|The signoff line for emails sent to users of the pool.|X||
